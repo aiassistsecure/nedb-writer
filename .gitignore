@@ -1,0 +1,10 @@
+target/
+djvenv/
+inspect/
+probe-data/
+smoke-data/
+proof-data/
+planned/
+*.json
+!mappings/*.toml
+__pycache__/
